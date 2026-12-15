@@ -1,0 +1,176 @@
+{
+    "category": {
+        "accuracy": 0.2143,
+        "precision_weighted": 0.2149,
+        "recall_weighted": 0.2143,
+        "f1_weighted": 0.214,
+        "average_confidence": 0.2749,
+        "classification_report": {
+            "Billing inquiry": {
+                "precision": 0.209366391184573,
+                "recall": 0.2324159021406728,
+                "f1-score": 0.22028985507246376,
+                "support": 327.0
+            },
+            "Cancellation request": {
+                "precision": 0.21212121212121213,
+                "recall": 0.20648967551622419,
+                "f1-score": 0.20926756352765322,
+                "support": 339.0
+            },
+            "Product inquiry": {
+                "precision": 0.20588235294117646,
+                "recall": 0.2347560975609756,
+                "f1-score": 0.21937321937321938,
+                "support": 328.0
+            },
+            "Refund request": {
+                "precision": 0.20512820512820512,
+                "recall": 0.18233618233618235,
+                "f1-score": 0.19306184012066366,
+                "support": 351.0
+            },
+            "Technical issue": {
+                "precision": 0.24126984126984127,
+                "recall": 0.2177650429799427,
+                "f1-score": 0.2289156626506024,
+                "support": 349.0
+            },
+            "accuracy": 0.21428571428571427,
+            "macro avg": {
+                "precision": 0.2147536005290016,
+                "recall": 0.21475258010679948,
+                "f1-score": 0.21418162814892047,
+                "support": 1694.0
+            },
+            "weighted avg": {
+                "precision": 0.21493771381011026,
+                "recall": 0.21428571428571427,
+                "f1-score": 0.21404201578890156,
+                "support": 1694.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                76,
+                54,
+                83,
+                59,
+                55
+            ],
+            [
+                73,
+                70,
+                73,
+                64,
+                59
+            ],
+            [
+                72,
+                66,
+                77,
+                50,
+                63
+            ],
+            [
+                80,
+                72,
+                73,
+                64,
+                62
+            ],
+            [
+                62,
+                68,
+                68,
+                75,
+                76
+            ]
+        ],
+        "class_labels": [
+            "Billing inquiry",
+            "Cancellation request",
+            "Product inquiry",
+            "Refund request",
+            "Technical issue"
+        ]
+    },
+    "priority": {
+        "accuracy": 0.2468,
+        "precision_weighted": 0.2489,
+        "recall_weighted": 0.2468,
+        "f1_weighted": 0.2475,
+        "average_confidence": 0.3316,
+        "classification_report": {
+            "Critical": {
+                "precision": 0.25471698113207547,
+                "recall": 0.24489795918367346,
+                "f1-score": 0.24971098265895952,
+                "support": 441.0
+            },
+            "High": {
+                "precision": 0.26713947990543735,
+                "recall": 0.2665094339622642,
+                "f1-score": 0.2668240850059032,
+                "support": 424.0
+            },
+            "Low": {
+                "precision": 0.19483568075117372,
+                "recall": 0.22133333333333333,
+                "f1-score": 0.20724094881398253,
+                "support": 375.0
+            },
+            "Medium": {
+                "precision": 0.27078384798099764,
+                "recall": 0.2511013215859031,
+                "f1-score": 0.26057142857142856,
+                "support": 454.0
+            },
+            "accuracy": 0.24675324675324675,
+            "macro avg": {
+                "precision": 0.24686899744242105,
+                "recall": 0.2459605120162935,
+                "f1-score": 0.24608686126256848,
+                "support": 1694.0
+            },
+            "weighted avg": {
+                "precision": 0.24887637274156657,
+                "recall": 0.24675324675324675,
+                "f1-score": 0.24750338829502724,
+                "support": 1694.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                108,
+                105,
+                125,
+                103
+            ],
+            [
+                92,
+                113,
+                107,
+                112
+            ],
+            [
+                105,
+                95,
+                83,
+                92
+            ],
+            [
+                119,
+                110,
+                111,
+                114
+            ]
+        ],
+        "class_labels": [
+            "Critical",
+            "High",
+            "Low",
+            "Medium"
+        ]
+    }
+}
