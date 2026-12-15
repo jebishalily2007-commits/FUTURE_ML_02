@@ -129,3 +129,19 @@ Users must provide their own authorized dataset to run the dashboard with ticket
 - Deploy the dashboard for demonstration.
 
 ## 10. Disclaimer
+
+This project was developed for educational purposes as part of the Future Interns Machine Learning Internship.
+
+The experimental predictions and priority suggestions should not be treated as final business decisions.
+
+## 11. Author
+
+**Jebisha Lily D**
+
+B.Tech - Artificial Intelligence and Data Science
+
+**Internship:** Future Interns - Machine Learning
+
+**GitHub Repository:**
+
+https://github.com/jebishalily2007-commits/FUTURE_ML_02
