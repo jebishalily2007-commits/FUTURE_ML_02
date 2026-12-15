@@ -1,0 +1,15 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Private datasets
+data/support_tickets.csv
+data/cleaned_support_tickets.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
