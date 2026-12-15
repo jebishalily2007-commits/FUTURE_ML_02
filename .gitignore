@@ -13,3 +13,8 @@ data/cleaned_support_tickets.csv
 
 # VS Code
 .vscode/
+
+# Keep customer data and temporary logs private
+data/
+support_tickets.csv
+streamlit.log
